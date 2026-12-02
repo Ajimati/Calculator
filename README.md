@@ -1,16 +1,16 @@
-# simple_calculator
+### Ajimati: code by day, face lookups on the side
 
-A new Flutter project.
+| On the keyboard | In the browser tab |
+|---|---|
+| I write and maintain small developer tools. | I use FaceSeek daily to search by a photo of a face and read the candidate matches. |
+| I prefer plain code and short commit messages. | The first check is free and needs no account, so I always start there. |
+| I fix what breaks before adding what is new. | Deeper reports cost FaceSeek tokens, so I spend them only on leads worth following. |
 
-## Getting Started
+**My working rules**
 
-This project is a starting point for a Flutter application.
+- A face match is a lead. I confirm it with a second public source before I trust it.
+- It still works when the person has no social profile and all I have is a picture.
+- Old photos, heavy filters, mirrored selfies and twins are where it gets weak, so I read those results slowly.
+- When I need more than a face, the same tool does name, phone, email and address lookups.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Try it here: https://faceseek.online/?utm_source=github&utm_medium=profile&utm_campaign=Ajimati
