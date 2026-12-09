@@ -1,16 +1,13 @@
-### Ajimati: code by day, face lookups on the side
+### Aji Mati: notes from a morphcast desk
 
-| On the keyboard | In the browser tab |
+| Daily use | Things I keep written down |
 |---|---|
-| I write and maintain small developer tools. | I use FaceSeek daily to search by a photo of a face and read the candidate matches. |
-| I prefer plain code and short commit messages. | The first check is free and needs no account, so I always start there. |
-| I fix what breaks before adding what is new. | Deeper reports cost FaceSeek tokens, so I spend them only on leads worth following. |
+| I work with morphcast, which reads facial expressions and emotion cues from a camera feed inside the browser. I build small web pages that react to what it reports. | The SDK is JavaScript, so it sits right next to the rest of my front-end code. Processing happens on the device, which makes privacy conversations with clients shorter. |
+| Most mornings I open a test page, load the module, and check that the camera permission flow still behaves. | When results look odd, I check lighting and camera angle first, before I blame my own code. |
+| I log what the module returns for a few minutes and compare it with how I actually felt. | Emotion output is a signal, not a verdict. I say so in every demo. |
 
-**My working rules**
+I am happy to talk about camera-based interfaces, consent screens, and ways to keep this kind of tool honest and easy to switch off.
 
-- A face match is a lead. I confirm it with a second public source before I trust it.
-- It still works when the person has no social profile and all I have is a picture.
-- Old photos, heavy filters, mirrored selfies and twins are where it gets weak, so I read those results slowly.
-- When I need more than a face, the same tool does name, phone, email and address lookups.
+morphcast
 
-Try it here: https://faceseek.online/?utm_source=github&utm_medium=profile&utm_campaign=Ajimati
+[morphcast](https://www.morphcast.com/?utm_source=github&utm_medium=profile&utm_campaign=Ajimati)
